@@ -1,0 +1,22 @@
+'''#stack
+stack=[]
+stack.append(10)
+stack.append(20)
+stack.append(30)
+print(stack)
+#pop
+stack.pop()
+print(stack)
+#peek
+print(stack[-1])'''
+#queues
+queue=[]
+queue.append(10)
+queue.append(20)
+queue.append(30)
+print("queue",queue)
+#dequeue
+queue.pop()
+print(queue)
+#peek
+print("front element",queue[0])
